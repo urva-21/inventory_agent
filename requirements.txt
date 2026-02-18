@@ -1,0 +1,29 @@
+# Python Requirements for Inventory Management System
+
+# Core dependencies (built-in with Python)
+# No installation needed for basic functionality:
+# - sqlite3 (built-in)
+# - datetime (built-in)
+# - os (built-in)
+
+# Optional dependencies for advanced features:
+
+# For advanced AI predictions (optional)
+# Uncomment and install if you want to use advanced ML features:
+# scikit-learn>=1.0.0
+# numpy>=1.21.0
+
+# For data visualization (future enhancement)
+# matplotlib>=3.5.0
+
+# For Excel export (future enhancement)
+# pandas>=1.4.0
+# openpyxl>=3.0.0
+
+# How to install optional packages:
+# pip install scikit-learn numpy
+# pip install matplotlib
+# pip install pandas openpyxl
+
+# Note: The basic inventory system works perfectly without any external packages!
+# These are only needed for advanced features.
